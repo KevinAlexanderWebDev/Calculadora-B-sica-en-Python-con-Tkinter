@@ -1,4 +1,4 @@
-# 🧮 Calculadora Básica en Python con Tkinter
+# 🧮 Calculadora Básica en Python con Tkinter | Por Kevin Alexander
 
 Una calculadora gráfica sencilla creada con Python y Tkinter. Permite realizar operaciones básicas como suma, resta, multiplicación y división entre dos números.
 
